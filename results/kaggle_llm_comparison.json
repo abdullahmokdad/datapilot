@@ -1,0 +1,1228 @@
+{
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "n": 67,
+  "modes": {
+    "one_shot_verified": {
+      "accuracy": 0.7910447761194029,
+      "completion": 0.7910447761194029,
+      "attempts_mean": 1,
+      "latency_mean_ms": 206.95313432835823,
+      "cases": [
+        {
+          "id": 0,
+          "dataset": "iris",
+          "question": "What is the average of sepal_length?",
+          "correct": true,
+          "complete": true,
+          "attempts": 1,
+          "latency_ms": 3295.18
+        },
+        {
+          "id": 1,
+          "dataset": "iris",
+          "question": "What is the median of sepal_length?",
+          "correct": true,
+          "complete": true,
+          "attempts": 1,
+          "latency_ms": 171.73
+        },
+        {
+          "id": 2,
+          "dataset": "iris",
+          "question": "What is the total of sepal_length?",
+          "correct": true,
+          "complete": true,
+          "attempts": 1,
+          "latency_ms": 160.79
+        },
+        {
+          "id": 3,
+          "dataset": "iris",
+          "question": "What is the average of sepal_width?",
+          "correct": true,
+          "complete": true,
+          "attempts": 1,
+          "latency_ms": 151.03
+        },
+        {
+          "id": 4,
+          "dataset": "iris",
+          "question": "What is the median of sepal_width?",
+          "correct": false,
+          "complete": false,
+          "attempts": 1,
+          "latency_ms": 143.23
+        },
+        {
+          "id": 5,
+          "dataset": "iris",
+          "question": "What is the total of sepal_width?",
+          "correct": true,
+          "complete": true,
+          "attempts": 1,
+          "latency_ms": 138.93
+        },
+        {
+          "id": 6,
+          "dataset": "iris",
+          "question": "What is the average of petal_length?",
+          "correct": true,
+          "complete": true,
+          "attempts": 1,
+          "latency_ms": 128.01
+        },
+        {
+          "id": 7,
+          "dataset": "iris",
+          "question": "What is the median of petal_length?",
+          "correct": true,
+          "complete": true,
+          "attempts": 1,
+          "latency_ms": 122.03
+        },
+        {
+          "id": 8,
+          "dataset": "iris",
+          "question": "What is the total of petal_length?",
+          "correct": true,
+          "complete": true,
+          "attempts": 1,
+          "latency_ms": 125.58
+        },
+        {
+          "id": 9,
+          "dataset": "iris",
+          "question": "What is the average of petal_width?",
+          "correct": true,
+          "complete": true,
+          "attempts": 1,
+          "latency_ms": 119.78
+        },
+        {
+          "id": 10,
+          "dataset": "iris",
+          "question": "What is the median of petal_width?",
+          "correct": true,
+          "complete": true,
+          "attempts": 1,
+          "latency_ms": 117.27
+        },
+        {
+          "id": 11,
+          "dataset": "iris",
+          "question": "What is the total of petal_width?",
+          "correct": true,
+          "complete": true,
+          "attempts": 1,
+          "latency_ms": 117.51
+        },
+        {
+          "id": 12,
+          "dataset": "iris",
+          "question": "How many missing values in sepal_length?",
+          "correct": true,
+          "complete": true,
+          "attempts": 1,
+          "latency_ms": 120.7
+        },
+        {
+          "id": 13,
+          "dataset": "iris",
+          "question": "How many missing values in sepal_width?",
+          "correct": true,
+          "complete": true,
+          "attempts": 1,
+          "latency_ms": 119.6
+        },
+        {
+          "id": 14,
+          "dataset": "iris",
+          "question": "Pearson correlation between sepal_length and sepal_width?",
+          "correct": true,
+          "complete": true,
+          "attempts": 1,
+          "latency_ms": 162.46
+        },
+        {
+          "id": 15,
+          "dataset": "wine",
+          "question": "What is the average of alcohol?",
+          "correct": false,
+          "complete": false,
+          "attempts": 1,
+          "latency_ms": 191.81
+        },
+        {
+          "id": 16,
+          "dataset": "wine",
+          "question": "What is the median of alcohol?",
+          "correct": true,
+          "complete": true,
+          "attempts": 1,
+          "latency_ms": 187.81
+        },
+        {
+          "id": 17,
+          "dataset": "wine",
+          "question": "What is the total of alcohol?",
+          "correct": true,
+          "complete": true,
+          "attempts": 1,
+          "latency_ms": 192.62
+        },
+        {
+          "id": 18,
+          "dataset": "wine",
+          "question": "What is the average of malic_acid?",
+          "correct": false,
+          "complete": false,
+          "attempts": 1,
+          "latency_ms": 194.18
+        },
+        {
+          "id": 19,
+          "dataset": "wine",
+          "question": "What is the median of malic_acid?",
+          "correct": true,
+          "complete": true,
+          "attempts": 1,
+          "latency_ms": 190.14
+        },
+        {
+          "id": 20,
+          "dataset": "wine",
+          "question": "What is the total of malic_acid?",
+          "correct": false,
+          "complete": false,
+          "attempts": 1,
+          "latency_ms": 184.26
+        },
+        {
+          "id": 21,
+          "dataset": "wine",
+          "question": "What is the average of ash?",
+          "correct": true,
+          "complete": true,
+          "attempts": 1,
+          "latency_ms": 168.43
+        },
+        {
+          "id": 22,
+          "dataset": "wine",
+          "question": "What is the median of ash?",
+          "correct": false,
+          "complete": false,
+          "attempts": 1,
+          "latency_ms": 172.69
+        },
+        {
+          "id": 23,
+          "dataset": "wine",
+          "question": "What is the total of ash?",
+          "correct": false,
+          "complete": false,
+          "attempts": 1,
+          "latency_ms": 170.12
+        },
+        {
+          "id": 24,
+          "dataset": "wine",
+          "question": "What is the average of magnesium?",
+          "correct": true,
+          "complete": true,
+          "attempts": 1,
+          "latency_ms": 190.58
+        },
+        {
+          "id": 25,
+          "dataset": "wine",
+          "question": "What is the median of magnesium?",
+          "correct": true,
+          "complete": true,
+          "attempts": 1,
+          "latency_ms": 191.45
+        },
+        {
+          "id": 26,
+          "dataset": "wine",
+          "question": "What is the total of magnesium?",
+          "correct": true,
+          "complete": true,
+          "attempts": 1,
+          "latency_ms": 186.23
+        },
+        {
+          "id": 27,
+          "dataset": "wine",
+          "question": "How many missing values in alcohol?",
+          "correct": true,
+          "complete": true,
+          "attempts": 1,
+          "latency_ms": 190.55
+        },
+        {
+          "id": 28,
+          "dataset": "wine",
+          "question": "How many missing values in malic_acid?",
+          "correct": true,
+          "complete": true,
+          "attempts": 1,
+          "latency_ms": 189.54
+        },
+        {
+          "id": 29,
+          "dataset": "wine",
+          "question": "Pearson correlation between alcohol and malic_acid?",
+          "correct": true,
+          "complete": true,
+          "attempts": 1,
+          "latency_ms": 247.3
+        },
+        {
+          "id": 30,
+          "dataset": "diabetes",
+          "question": "What is the average of age?",
+          "correct": true,
+          "complete": true,
+          "attempts": 1,
+          "latency_ms": 148.01
+        },
+        {
+          "id": 31,
+          "dataset": "diabetes",
+          "question": "What is the median of age?",
+          "correct": true,
+          "complete": true,
+          "attempts": 1,
+          "latency_ms": 147.55
+        },
+        {
+          "id": 32,
+          "dataset": "diabetes",
+          "question": "What is the total of age?",
+          "correct": true,
+          "complete": true,
+          "attempts": 1,
+          "latency_ms": 149.21
+        },
+        {
+          "id": 33,
+          "dataset": "diabetes",
+          "question": "What is the average of bmi?",
+          "correct": true,
+          "complete": true,
+          "attempts": 1,
+          "latency_ms": 149.19
+        },
+        {
+          "id": 34,
+          "dataset": "diabetes",
+          "question": "What is the median of bmi?",
+          "correct": true,
+          "complete": true,
+          "attempts": 1,
+          "latency_ms": 153.79
+        },
+        {
+          "id": 35,
+          "dataset": "diabetes",
+          "question": "What is the total of bmi?",
+          "correct": true,
+          "complete": true,
+          "attempts": 1,
+          "latency_ms": 153.05
+        },
+        {
+          "id": 36,
+          "dataset": "diabetes",
+          "question": "What is the average of bp?",
+          "correct": true,
+          "complete": true,
+          "attempts": 1,
+          "latency_ms": 148.39
+        },
+        {
+          "id": 37,
+          "dataset": "diabetes",
+          "question": "What is the median of bp?",
+          "correct": true,
+          "complete": true,
+          "attempts": 1,
+          "latency_ms": 150.48
+        },
+        {
+          "id": 38,
+          "dataset": "diabetes",
+          "question": "What is the total of bp?",
+          "correct": true,
+          "complete": true,
+          "attempts": 1,
+          "latency_ms": 152.73
+        },
+        {
+          "id": 39,
+          "dataset": "diabetes",
+          "question": "What is the average of s1?",
+          "correct": true,
+          "complete": true,
+          "attempts": 1,
+          "latency_ms": 151.54
+        },
+        {
+          "id": 40,
+          "dataset": "diabetes",
+          "question": "What is the median of s1?",
+          "correct": true,
+          "complete": true,
+          "attempts": 1,
+          "latency_ms": 151.74
+        },
+        {
+          "id": 41,
+          "dataset": "diabetes",
+          "question": "What is the total of s1?",
+          "correct": false,
+          "complete": false,
+          "attempts": 1,
+          "latency_ms": 184.27
+        },
+        {
+          "id": 42,
+          "dataset": "diabetes",
+          "question": "How many missing values in age?",
+          "correct": true,
+          "complete": true,
+          "attempts": 1,
+          "latency_ms": 147.89
+        },
+        {
+          "id": 43,
+          "dataset": "diabetes",
+          "question": "How many missing values in bmi?",
+          "correct": true,
+          "complete": true,
+          "attempts": 1,
+          "latency_ms": 151.78
+        },
+        {
+          "id": 44,
+          "dataset": "diabetes",
+          "question": "Pearson correlation between age and bmi?",
+          "correct": true,
+          "complete": true,
+          "attempts": 1,
+          "latency_ms": 203.82
+        },
+        {
+          "id": 45,
+          "dataset": "sales",
+          "question": "What is the average of units?",
+          "correct": true,
+          "complete": true,
+          "attempts": 1,
+          "latency_ms": 122.53
+        },
+        {
+          "id": 46,
+          "dataset": "sales",
+          "question": "What is the median of units?",
+          "correct": true,
+          "complete": true,
+          "attempts": 1,
+          "latency_ms": 126.6
+        },
+        {
+          "id": 47,
+          "dataset": "sales",
+          "question": "What is the total of units?",
+          "correct": true,
+          "complete": true,
+          "attempts": 1,
+          "latency_ms": 127.35
+        },
+        {
+          "id": 48,
+          "dataset": "sales",
+          "question": "What is the average of revenue?",
+          "correct": true,
+          "complete": true,
+          "attempts": 1,
+          "latency_ms": 130.58
+        },
+        {
+          "id": 49,
+          "dataset": "sales",
+          "question": "What is the median of revenue?",
+          "correct": false,
+          "complete": false,
+          "attempts": 1,
+          "latency_ms": 129.2
+        },
+        {
+          "id": 50,
+          "dataset": "sales",
+          "question": "What is the total of revenue?",
+          "correct": false,
+          "complete": false,
+          "attempts": 1,
+          "latency_ms": 131.01
+        },
+        {
+          "id": 51,
+          "dataset": "sales",
+          "question": "What is the average of discount?",
+          "correct": true,
+          "complete": true,
+          "attempts": 1,
+          "latency_ms": 129.25
+        },
+        {
+          "id": 52,
+          "dataset": "sales",
+          "question": "What is the median of discount?",
+          "correct": true,
+          "complete": true,
+          "attempts": 1,
+          "latency_ms": 128.94
+        },
+        {
+          "id": 53,
+          "dataset": "sales",
+          "question": "What is the total of discount?",
+          "correct": true,
+          "complete": true,
+          "attempts": 1,
+          "latency_ms": 128.36
+        },
+        {
+          "id": 54,
+          "dataset": "sales",
+          "question": "How many missing values in units?",
+          "correct": true,
+          "complete": true,
+          "attempts": 1,
+          "latency_ms": 127.9
+        },
+        {
+          "id": 55,
+          "dataset": "sales",
+          "question": "How many missing values in revenue?",
+          "correct": true,
+          "complete": true,
+          "attempts": 1,
+          "latency_ms": 129.27
+        },
+        {
+          "id": 56,
+          "dataset": "sales",
+          "question": "Pearson correlation between units and revenue?",
+          "correct": true,
+          "complete": true,
+          "attempts": 1,
+          "latency_ms": 156.38
+        },
+        {
+          "id": 57,
+          "dataset": "iris",
+          "question": "mean petal_length by species",
+          "correct": true,
+          "complete": true,
+          "attempts": 1,
+          "latency_ms": 167.6
+        },
+        {
+          "id": 58,
+          "dataset": "iris",
+          "question": "sum petal_length by species",
+          "correct": false,
+          "complete": false,
+          "attempts": 1,
+          "latency_ms": 166.19
+        },
+        {
+          "id": 59,
+          "dataset": "wine",
+          "question": "mean alcohol by cultivar",
+          "correct": false,
+          "complete": false,
+          "attempts": 1,
+          "latency_ms": 245.14
+        },
+        {
+          "id": 60,
+          "dataset": "wine",
+          "question": "sum alcohol by cultivar",
+          "correct": true,
+          "complete": true,
+          "attempts": 1,
+          "latency_ms": 248.18
+        },
+        {
+          "id": 61,
+          "dataset": "sales",
+          "question": "mean revenue by region",
+          "correct": false,
+          "complete": false,
+          "attempts": 1,
+          "latency_ms": 171.92
+        },
+        {
+          "id": 62,
+          "dataset": "sales",
+          "question": "sum revenue by region",
+          "correct": false,
+          "complete": false,
+          "attempts": 1,
+          "latency_ms": 167.57
+        },
+        {
+          "id": 63,
+          "dataset": "iris",
+          "question": "Frequency distribution of species",
+          "correct": true,
+          "complete": true,
+          "attempts": 1,
+          "latency_ms": 163.89
+        },
+        {
+          "id": 64,
+          "dataset": "wine",
+          "question": "Frequency distribution of cultivar",
+          "correct": true,
+          "complete": true,
+          "attempts": 1,
+          "latency_ms": 248.03
+        },
+        {
+          "id": 65,
+          "dataset": "sales",
+          "question": "Frequency distribution of channel",
+          "correct": true,
+          "complete": true,
+          "attempts": 1,
+          "latency_ms": 166.45
+        },
+        {
+          "id": 66,
+          "dataset": "sales",
+          "question": "Monthly total revenue by date",
+          "correct": false,
+          "complete": false,
+          "attempts": 1,
+          "latency_ms": 168.54
+        }
+      ]
+    },
+    "iterative_verified": {
+      "accuracy": 0.9850746268656716,
+      "completion": 0.9850746268656716,
+      "attempts_mean": 1.2835820895522387,
+      "latency_mean_ms": 229.91716417910447,
+      "cases": [
+        {
+          "id": 0,
+          "dataset": "iris",
+          "question": "What is the average of sepal_length?",
+          "correct": true,
+          "complete": true,
+          "attempts": 1,
+          "latency_ms": 118.48
+        },
+        {
+          "id": 1,
+          "dataset": "iris",
+          "question": "What is the median of sepal_length?",
+          "correct": true,
+          "complete": true,
+          "attempts": 1,
+          "latency_ms": 117.29
+        },
+        {
+          "id": 2,
+          "dataset": "iris",
+          "question": "What is the total of sepal_length?",
+          "correct": true,
+          "complete": true,
+          "attempts": 1,
+          "latency_ms": 114.84
+        },
+        {
+          "id": 3,
+          "dataset": "iris",
+          "question": "What is the average of sepal_width?",
+          "correct": true,
+          "complete": true,
+          "attempts": 1,
+          "latency_ms": 115.38
+        },
+        {
+          "id": 4,
+          "dataset": "iris",
+          "question": "What is the median of sepal_width?",
+          "correct": true,
+          "complete": true,
+          "attempts": 2,
+          "latency_ms": 276.14
+        },
+        {
+          "id": 5,
+          "dataset": "iris",
+          "question": "What is the total of sepal_width?",
+          "correct": true,
+          "complete": true,
+          "attempts": 1,
+          "latency_ms": 118.62
+        },
+        {
+          "id": 6,
+          "dataset": "iris",
+          "question": "What is the average of petal_length?",
+          "correct": true,
+          "complete": true,
+          "attempts": 1,
+          "latency_ms": 114.37
+        },
+        {
+          "id": 7,
+          "dataset": "iris",
+          "question": "What is the median of petal_length?",
+          "correct": true,
+          "complete": true,
+          "attempts": 1,
+          "latency_ms": 117.07
+        },
+        {
+          "id": 8,
+          "dataset": "iris",
+          "question": "What is the total of petal_length?",
+          "correct": true,
+          "complete": true,
+          "attempts": 1,
+          "latency_ms": 117.7
+        },
+        {
+          "id": 9,
+          "dataset": "iris",
+          "question": "What is the average of petal_width?",
+          "correct": true,
+          "complete": true,
+          "attempts": 1,
+          "latency_ms": 116.03
+        },
+        {
+          "id": 10,
+          "dataset": "iris",
+          "question": "What is the median of petal_width?",
+          "correct": true,
+          "complete": true,
+          "attempts": 1,
+          "latency_ms": 116.59
+        },
+        {
+          "id": 11,
+          "dataset": "iris",
+          "question": "What is the total of petal_width?",
+          "correct": true,
+          "complete": true,
+          "attempts": 1,
+          "latency_ms": 115.93
+        },
+        {
+          "id": 12,
+          "dataset": "iris",
+          "question": "How many missing values in sepal_length?",
+          "correct": true,
+          "complete": true,
+          "attempts": 1,
+          "latency_ms": 116.15
+        },
+        {
+          "id": 13,
+          "dataset": "iris",
+          "question": "How many missing values in sepal_width?",
+          "correct": true,
+          "complete": true,
+          "attempts": 1,
+          "latency_ms": 116.63
+        },
+        {
+          "id": 14,
+          "dataset": "iris",
+          "question": "Pearson correlation between sepal_length and sepal_width?",
+          "correct": true,
+          "complete": true,
+          "attempts": 1,
+          "latency_ms": 162.6
+        },
+        {
+          "id": 15,
+          "dataset": "wine",
+          "question": "What is the average of alcohol?",
+          "correct": true,
+          "complete": true,
+          "attempts": 2,
+          "latency_ms": 398.86
+        },
+        {
+          "id": 16,
+          "dataset": "wine",
+          "question": "What is the median of alcohol?",
+          "correct": true,
+          "complete": true,
+          "attempts": 1,
+          "latency_ms": 190.47
+        },
+        {
+          "id": 17,
+          "dataset": "wine",
+          "question": "What is the total of alcohol?",
+          "correct": true,
+          "complete": true,
+          "attempts": 1,
+          "latency_ms": 191.83
+        },
+        {
+          "id": 18,
+          "dataset": "wine",
+          "question": "What is the average of malic_acid?",
+          "correct": true,
+          "complete": true,
+          "attempts": 3,
+          "latency_ms": 625.58
+        },
+        {
+          "id": 19,
+          "dataset": "wine",
+          "question": "What is the median of malic_acid?",
+          "correct": true,
+          "complete": true,
+          "attempts": 1,
+          "latency_ms": 197.44
+        },
+        {
+          "id": 20,
+          "dataset": "wine",
+          "question": "What is the total of malic_acid?",
+          "correct": true,
+          "complete": true,
+          "attempts": 2,
+          "latency_ms": 548.92
+        },
+        {
+          "id": 21,
+          "dataset": "wine",
+          "question": "What is the average of ash?",
+          "correct": true,
+          "complete": true,
+          "attempts": 1,
+          "latency_ms": 174.66
+        },
+        {
+          "id": 22,
+          "dataset": "wine",
+          "question": "What is the median of ash?",
+          "correct": true,
+          "complete": true,
+          "attempts": 2,
+          "latency_ms": 859.81
+        },
+        {
+          "id": 23,
+          "dataset": "wine",
+          "question": "What is the total of ash?",
+          "correct": true,
+          "complete": true,
+          "attempts": 2,
+          "latency_ms": 512.36
+        },
+        {
+          "id": 24,
+          "dataset": "wine",
+          "question": "What is the average of magnesium?",
+          "correct": true,
+          "complete": true,
+          "attempts": 1,
+          "latency_ms": 196.2
+        },
+        {
+          "id": 25,
+          "dataset": "wine",
+          "question": "What is the median of magnesium?",
+          "correct": true,
+          "complete": true,
+          "attempts": 1,
+          "latency_ms": 192.38
+        },
+        {
+          "id": 26,
+          "dataset": "wine",
+          "question": "What is the total of magnesium?",
+          "correct": true,
+          "complete": true,
+          "attempts": 1,
+          "latency_ms": 195.06
+        },
+        {
+          "id": 27,
+          "dataset": "wine",
+          "question": "How many missing values in alcohol?",
+          "correct": true,
+          "complete": true,
+          "attempts": 1,
+          "latency_ms": 193.58
+        },
+        {
+          "id": 28,
+          "dataset": "wine",
+          "question": "How many missing values in malic_acid?",
+          "correct": true,
+          "complete": true,
+          "attempts": 1,
+          "latency_ms": 200.3
+        },
+        {
+          "id": 29,
+          "dataset": "wine",
+          "question": "Pearson correlation between alcohol and malic_acid?",
+          "correct": true,
+          "complete": true,
+          "attempts": 1,
+          "latency_ms": 250.41
+        },
+        {
+          "id": 30,
+          "dataset": "diabetes",
+          "question": "What is the average of age?",
+          "correct": true,
+          "complete": true,
+          "attempts": 1,
+          "latency_ms": 161.92
+        },
+        {
+          "id": 31,
+          "dataset": "diabetes",
+          "question": "What is the median of age?",
+          "correct": true,
+          "complete": true,
+          "attempts": 1,
+          "latency_ms": 156.84
+        },
+        {
+          "id": 32,
+          "dataset": "diabetes",
+          "question": "What is the total of age?",
+          "correct": true,
+          "complete": true,
+          "attempts": 1,
+          "latency_ms": 155.37
+        },
+        {
+          "id": 33,
+          "dataset": "diabetes",
+          "question": "What is the average of bmi?",
+          "correct": true,
+          "complete": true,
+          "attempts": 1,
+          "latency_ms": 158.76
+        },
+        {
+          "id": 34,
+          "dataset": "diabetes",
+          "question": "What is the median of bmi?",
+          "correct": true,
+          "complete": true,
+          "attempts": 1,
+          "latency_ms": 154.38
+        },
+        {
+          "id": 35,
+          "dataset": "diabetes",
+          "question": "What is the total of bmi?",
+          "correct": true,
+          "complete": true,
+          "attempts": 1,
+          "latency_ms": 153.04
+        },
+        {
+          "id": 36,
+          "dataset": "diabetes",
+          "question": "What is the average of bp?",
+          "correct": true,
+          "complete": true,
+          "attempts": 1,
+          "latency_ms": 153.12
+        },
+        {
+          "id": 37,
+          "dataset": "diabetes",
+          "question": "What is the median of bp?",
+          "correct": true,
+          "complete": true,
+          "attempts": 1,
+          "latency_ms": 152.36
+        },
+        {
+          "id": 38,
+          "dataset": "diabetes",
+          "question": "What is the total of bp?",
+          "correct": true,
+          "complete": true,
+          "attempts": 1,
+          "latency_ms": 149.53
+        },
+        {
+          "id": 39,
+          "dataset": "diabetes",
+          "question": "What is the average of s1?",
+          "correct": true,
+          "complete": true,
+          "attempts": 1,
+          "latency_ms": 151.76
+        },
+        {
+          "id": 40,
+          "dataset": "diabetes",
+          "question": "What is the median of s1?",
+          "correct": true,
+          "complete": true,
+          "attempts": 1,
+          "latency_ms": 152.27
+        },
+        {
+          "id": 41,
+          "dataset": "diabetes",
+          "question": "What is the total of s1?",
+          "correct": true,
+          "complete": true,
+          "attempts": 2,
+          "latency_ms": 399.05
+        },
+        {
+          "id": 42,
+          "dataset": "diabetes",
+          "question": "How many missing values in age?",
+          "correct": true,
+          "complete": true,
+          "attempts": 1,
+          "latency_ms": 154.81
+        },
+        {
+          "id": 43,
+          "dataset": "diabetes",
+          "question": "How many missing values in bmi?",
+          "correct": true,
+          "complete": true,
+          "attempts": 1,
+          "latency_ms": 149.69
+        },
+        {
+          "id": 44,
+          "dataset": "diabetes",
+          "question": "Pearson correlation between age and bmi?",
+          "correct": true,
+          "complete": true,
+          "attempts": 1,
+          "latency_ms": 200.96
+        },
+        {
+          "id": 45,
+          "dataset": "sales",
+          "question": "What is the average of units?",
+          "correct": true,
+          "complete": true,
+          "attempts": 1,
+          "latency_ms": 127.45
+        },
+        {
+          "id": 46,
+          "dataset": "sales",
+          "question": "What is the median of units?",
+          "correct": true,
+          "complete": true,
+          "attempts": 1,
+          "latency_ms": 128.52
+        },
+        {
+          "id": 47,
+          "dataset": "sales",
+          "question": "What is the total of units?",
+          "correct": true,
+          "complete": true,
+          "attempts": 1,
+          "latency_ms": 127.9
+        },
+        {
+          "id": 48,
+          "dataset": "sales",
+          "question": "What is the average of revenue?",
+          "correct": true,
+          "complete": true,
+          "attempts": 1,
+          "latency_ms": 130.62
+        },
+        {
+          "id": 49,
+          "dataset": "sales",
+          "question": "What is the median of revenue?",
+          "correct": true,
+          "complete": true,
+          "attempts": 2,
+          "latency_ms": 265.62
+        },
+        {
+          "id": 50,
+          "dataset": "sales",
+          "question": "What is the total of revenue?",
+          "correct": true,
+          "complete": true,
+          "attempts": 2,
+          "latency_ms": 266.21
+        },
+        {
+          "id": 51,
+          "dataset": "sales",
+          "question": "What is the average of discount?",
+          "correct": true,
+          "complete": true,
+          "attempts": 1,
+          "latency_ms": 131.29
+        },
+        {
+          "id": 52,
+          "dataset": "sales",
+          "question": "What is the median of discount?",
+          "correct": true,
+          "complete": true,
+          "attempts": 1,
+          "latency_ms": 129.4
+        },
+        {
+          "id": 53,
+          "dataset": "sales",
+          "question": "What is the total of discount?",
+          "correct": true,
+          "complete": true,
+          "attempts": 1,
+          "latency_ms": 128.7
+        },
+        {
+          "id": 54,
+          "dataset": "sales",
+          "question": "How many missing values in units?",
+          "correct": true,
+          "complete": true,
+          "attempts": 1,
+          "latency_ms": 128.4
+        },
+        {
+          "id": 55,
+          "dataset": "sales",
+          "question": "How many missing values in revenue?",
+          "correct": true,
+          "complete": true,
+          "attempts": 1,
+          "latency_ms": 132.2
+        },
+        {
+          "id": 56,
+          "dataset": "sales",
+          "question": "Pearson correlation between units and revenue?",
+          "correct": true,
+          "complete": true,
+          "attempts": 1,
+          "latency_ms": 158.78
+        },
+        {
+          "id": 57,
+          "dataset": "iris",
+          "question": "mean petal_length by species",
+          "correct": true,
+          "complete": true,
+          "attempts": 1,
+          "latency_ms": 168.44
+        },
+        {
+          "id": 58,
+          "dataset": "iris",
+          "question": "sum petal_length by species",
+          "correct": true,
+          "complete": true,
+          "attempts": 2,
+          "latency_ms": 340.53
+        },
+        {
+          "id": 59,
+          "dataset": "wine",
+          "question": "mean alcohol by cultivar",
+          "correct": true,
+          "complete": true,
+          "attempts": 2,
+          "latency_ms": 541.74
+        },
+        {
+          "id": 60,
+          "dataset": "wine",
+          "question": "sum alcohol by cultivar",
+          "correct": true,
+          "complete": true,
+          "attempts": 1,
+          "latency_ms": 254.11
+        },
+        {
+          "id": 61,
+          "dataset": "sales",
+          "question": "mean revenue by region",
+          "correct": true,
+          "complete": true,
+          "attempts": 2,
+          "latency_ms": 461.03
+        },
+        {
+          "id": 62,
+          "dataset": "sales",
+          "question": "sum revenue by region",
+          "correct": true,
+          "complete": true,
+          "attempts": 4,
+          "latency_ms": 922.01
+        },
+        {
+          "id": 63,
+          "dataset": "iris",
+          "question": "Frequency distribution of species",
+          "correct": true,
+          "complete": true,
+          "attempts": 1,
+          "latency_ms": 166.37
+        },
+        {
+          "id": 64,
+          "dataset": "wine",
+          "question": "Frequency distribution of cultivar",
+          "correct": true,
+          "complete": true,
+          "attempts": 1,
+          "latency_ms": 250.85
+        },
+        {
+          "id": 65,
+          "dataset": "sales",
+          "question": "Frequency distribution of channel",
+          "correct": true,
+          "complete": true,
+          "attempts": 1,
+          "latency_ms": 165.85
+        },
+        {
+          "id": 66,
+          "dataset": "sales",
+          "question": "Monthly total revenue by date",
+          "correct": false,
+          "complete": false,
+          "attempts": 4,
+          "latency_ms": 792.89
+        }
+      ]
+    }
+  }
+}

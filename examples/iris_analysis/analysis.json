@@ -1,0 +1,91 @@
+{
+  "id": "c28eacdafe39",
+  "question": "mean petal_length by species then correlation between petal_length and petal_width",
+  "model": "deterministic parser",
+  "backend": "LangGraph",
+  "complete": true,
+  "goals": [
+    "mean petal_length by species",
+    "correlation between petal_length and petal_width"
+  ],
+  "evidence": [
+    {
+      "goal": "mean petal_length by species",
+      "call": {
+        "tool": "group",
+        "args": {
+          "column": "petal_length",
+          "by": "species",
+          "metric": "mean"
+        }
+      },
+      "result": {
+        "column": "petal_length",
+        "by": "species",
+        "metric": "mean",
+        "groups": [
+          {
+            "group": "setosa",
+            "value": 1.462,
+            "n": 50
+          },
+          {
+            "group": "versicolor",
+            "value": 4.26,
+            "n": 50
+          },
+          {
+            "group": "virginica",
+            "value": 5.5520000000000005,
+            "n": 50
+          }
+        ]
+      }
+    },
+    {
+      "goal": "correlation between petal_length and petal_width",
+      "call": {
+        "tool": "correlation",
+        "args": {
+          "x": "petal_length",
+          "y": "petal_width"
+        }
+      },
+      "result": {
+        "x": "petal_length",
+        "y": "petal_width",
+        "pearson": 0.9628654314027961,
+        "n": 150
+      }
+    }
+  ],
+  "attempts": 2,
+  "errors": [],
+  "trace": [
+    {
+      "stage": "Planner",
+      "detail": "{\"tool\": \"group\", \"args\": {\"column\": \"petal_length\", \"by\": \"species\", \"metric\": \"mean\"}}"
+    },
+    {
+      "stage": "Tool",
+      "detail": "group succeeded"
+    },
+    {
+      "stage": "Critic",
+      "detail": "Tool and arguments matched supported request; evidence accepted"
+    },
+    {
+      "stage": "Planner",
+      "detail": "{\"tool\": \"correlation\", \"args\": {\"x\": \"petal_length\", \"y\": \"petal_width\"}}"
+    },
+    {
+      "stage": "Tool",
+      "detail": "correlation succeeded"
+    },
+    {
+      "stage": "Critic",
+      "detail": "Tool and arguments matched supported request; evidence accepted"
+    }
+  ],
+  "latency_ms": 6.37
+}
